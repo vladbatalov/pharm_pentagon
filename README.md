@@ -87,7 +87,7 @@
 Интерактивный дашборд из 4 связанных страниц со сквозной фильтрацией по аптекам и периодам (исходный файл `.pbix` доступен в папке [`/powerbi`](https://github.com)):
 
 #### 1. Пульс сети и P&L (Сводный контроль собственника)
-![Пульс сети и P&L](https://github.com)
+![Пульс сети и P&L]((https://github.com/vladbatalov/pharm_pentagon/blob/main/powerbi/screenshots/Screenshot1.png))
 
 #### 2. Запасы и просрочка (Аудит ликвидности и оборачиваемости)
 ![Запасы и просрочка](https://github.com)
