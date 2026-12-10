@@ -82,24 +82,24 @@
   <img src="assets/architecture_7_modules.png" alt="7 функциональных модулей вокруг ядра DWH MySQL 8.0" width="100%">
 </p>
 
-### 📊 Управленческий BI-контур (Power BI)
+## 📊 Аналитический дашборд Power BI (Аптека Бобёр)
 
 Интерактивный дашборд для контроля валовой маржи, выявления скрытых потерь и управления неликвидными остатками аптечной сети.
 
 ### 1. Сводка для руководителя (Executive Summary)
-![Executive Summary](https://githubusercontent.com)
+![Executive Summary](powerbi/screenshots/Screenshot1.png)
 *Ключевые финансовые показатели (KPI), динамика выручки, валовая прибыль и контроль соблюдения минимальной наценки (5%).*
 
 ### 2. Скрытые потери и упущенная маржа
-![Lost Margin and Shortages](https://githubusercontent.com)
+![Lost Margin and Shortages](powerbi/screenshots/Screenshot2.png)
 *Анализ подтвержденных недостач (`CONFIRMED_MISSING`) и расчет упущенной выгоды в разрезе торговых точек.*
 
 ### 3. Контроль сроков годности и автоуценка
-![Expiration Tracking](https://githubusercontent.com)
+![Expiration Tracking](powerbi/screenshots/Screenshot3.png)
 *Партионный учет остатков, мониторинг препаратов с истекающим сроком годности и расчет динамической уценки.*
 
 ### 4. KPI персонала и мотивация заведующих
-![Staff KPI and Bonuses](https://githubusercontent.com)
+![Staff KPI and Bonuses](powerbi/screenshots/Screenshot4.png)
 *Расчет динамических премий и штрафов заведующих аптеками на основе ликвидности товарных запасов и сокращения неликвидов.*
 
 
