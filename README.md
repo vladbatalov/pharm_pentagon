@@ -6,12 +6,9 @@
 
 > 📘 **[Бизнес-концепция проекта (BRD & System Design v3.0)](CONCEPT.md)** · **[Скачать в Word (.docx)](docs/Apteka_Bober_Concept_v2.docx)** · 📖 **[Глоссарий терминов и метрик](GLOSSARY.md)**
 
+> 📊 **[Скачать интерактивный дашборд Power BI (.pbix)](powerbi/Apteka_Bober.pbix)**
 
 > 🌐 **[Открыть интерактивный сайт-кейс (GitHub Pages)](https://vladbatalov.github.io/pharm_pentagon/)**
-
-
-
-
 
 # 🐘 Стая из 7 слонов — Аналитическая платформа управления аптечной сетью (DWH на MySQL 8.0)
 
